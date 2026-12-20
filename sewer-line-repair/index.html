@@ -11,7 +11,7 @@
 <link href="/assets/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/assets/favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="/assets/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="Emergency Sewer Line Repair Naples FL | Naples 24/7" property="og:title"/>
 <meta content="Sewer line repair and spot repairs for cracked, offset, or root-intruded sewer laterals in Naples, FL." property="og:description"/>
 <meta content="website" property="og:type"/>
@@ -343,6 +343,25 @@ main p{font-size:16px}
  "longitude": -81.7942944
  }
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">@media(max-width:900px){button[data-menu-fit],button[data-close-fit]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-menu-fit]:has(.menu-fit-lines){display:inline-grid;place-items:center;color:#1b2b3b;background:#fff;border:1px solid #64748b}button[data-menu-fit] .menu-fit-lines{display:block!important;inline-size:22px;block-size:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-menu-fit]:has(.menu-fit-lines)::before,button[data-menu-fit]:has(.menu-fit-lines)::after{content:none!important}}.viewport-closing-call{box-sizing:border-box;margin:1.5rem 0 1rem;padding:clamp(1rem,2.4vw,1.45rem);border:1px solid #bac9d3;border-radius:.65rem;background:#edf3f7;color:#1d3444}.viewport-closing-call p{margin:0 0 .8rem;color:inherit}.viewport-closing-call a{display:inline-flex;min-height:44px;align-items:center;box-sizing:border-box;padding:.6rem .9rem;border-radius:.4rem;background:#1c3b58;color:white!important;font-weight:700;text-decoration:none}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -384,11 +403,11 @@ main p{font-size:16px}
 <a href="/contact/">Contact</a>
 <a class="btn navcall" href="tel:+19036515125">☎ Call Now</a>
 </div>
-<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle"></button>
+<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle" data-menu-fit><span class="menu-fit-lines" aria-hidden="true"></span></button>
 </div></nav>
 <div aria-label="Navigation menu" aria-modal="true" class="mob-drawer" hidden="" id="mob-drawer" role="dialog">
 <div class="drawer-inner">
-<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close">✕</button>
+<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close" data-close-fit>✕</button>
 <ul>
 <li><a href="/">Home</a></li>
 <li><a href="/about/">About</a></li>
@@ -424,6 +443,7 @@ main p{font-size:16px}
 <div>
 <div class="badge">Camera-Verified Repairs</div>
 <h1>Emergency Sewer Line Repair in <span>Naples, FL</span></h1>
+<p class="service-hero-intake">When you call, tell us which fixtures back up and whether you already have a sewer camera report.</p>
 <p>A sewer line that backs up more than once, or a yard that's suddenly soggy along the line's path, usually means a crack, offset joint, or root intrusion somewhere in the lateral. We confirm exactly where before recommending a fix.</p>
 <div class="cta-row"><a class="btn" href="tel:+19036515125">☎ (903) 651-5125</a><a class="btn ghost" href="#pricing">See Pricing</a></div>
 </div>
@@ -440,6 +460,28 @@ main p{font-size:16px}
 <h2>Older Lines, Root Growth, And Shifting Soil</h2>
 <p class="lead">Naples' older neighborhoods have a mix of clay and cast iron sewer laterals, and both develop small joint gaps over decades that mature tree roots find and exploit. Sandy soil that shifts over time can also cause a section of pipe to settle unevenly, creating a low spot, called a belly, where waste collects instead of draining. Either problem shows up first as a repeat clog, not an obvious break.</p>
 </div></section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Dealing with a repeat sewer problem?</strong><p class="body-dispatch-text">Mention any camera report and whether wastewater is coming back into the building.</p></div><a class="body-dispatch-call" href="tel:+19036515125">Call (903) 651-5125</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-s0" aria-labelledby="leadsmart-intake-s0-title">
+<h2 id="leadsmart-intake-s0-title">Emergency sewer backups, odors and roots</h2>
+<p>For an emergency sewer backup, tell us whether sewage comes up through a basement drain, bathtub or shower, and whether using another fixture sets it off. Say if there is a sewer odor without standing water. For repeat clogs, mention whether a prior camera visit found roots and whether you are calling about root removal or another inspection.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-s1" aria-labelledby="leadsmart-intake-s1-title">
+<h2 id="leadsmart-intake-s1-title">Sewer line repair, replacement and trenchless methods</h2>
+<p>Describe any crack, collapse, belly or damaged joint found on inspection. A cast iron, clay or Orangeburg sewer line can raise different replacement questions. Ask whether a short repair, open excavation, trenchless pipe lining or pipe bursting fits the condition and access. Lining and replacement are not the same job.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-s3" aria-labelledby="leadsmart-intake-s3-title">
+<h2 id="leadsmart-intake-s3-title">Sewer cleanout repair or installation</h2>
+<p>Call about installing a new sewer cleanout, repairing a damaged one or replacing a broken cap. A usable cleanout gives access for clearing and camera work. Tell us if wastewater is coming through it; that can point to a blockage beyond the access opening.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-p1" aria-labelledby="leadsmart-intake-p1-title">
+<h2 id="leadsmart-intake-p1-title">Basement bathroom plumbing and backwater valves</h2>
+<p>Tell us whether the bathroom is below the sewer line and whether the job is a new connection, pump or drain issue, or a backwater valve. A backwater valve limits reverse flow on a drain; it is not a drinking-water backflow assembly. The existing drainage layout determines what needs inspection before installation.</p>
+</section>
 <section class="sec b"><div class="wrap">
 <div class="kick">Signs To Watch For</div>
 <h2>When It's The Line, Not Just A Clog</h2>
@@ -521,13 +563,14 @@ main p{font-size:16px}
 </div>
 <p style="margin-top:22px;font-size:14.5px;color:var(--gray)">Sewer backing up? Call <a href="tel:+19036515125" style="color:var(--cobalt-d);font-weight:700">(903) 651-5125</a>.</p>
 </div></section>
+<section class="viewport-closing-call" data-service-close="true" aria-label="Closing service call"><p><strong>Dealing with a repeat sewer problem?</strong> Mention any camera report and whether wastewater is coming back into the building.</p><a href="tel:+19036515125">Call (903) 651-5125</a></section>
 </article>
 <aside aria-label="24/7 emergency line" class="sidecard">
 <div class="kick">24/7 Emergency Line Open</div>
 <h3>Sewage Coming Back Up?</h3>
 <p>Stop using water and call. We find out if it is a clog or a damaged line.</p>
 <a class="btn" href="tel:+19036515125">☎ (903) 651-5125</a>
-<ul><li>A flat, written quote before work begins</li><li>Same-day service available</li><li>Naples and all of Collier County</li></ul>
+<ul><li>A flat, written quote before work begins</li><li>Ask dispatch about availability</li><li>Naples and all of Collier County</li></ul>
 <a class="sc-link" href="/sewer-camera-inspection/">Sewer camera inspection →</a>
 </aside>
 </div></section>

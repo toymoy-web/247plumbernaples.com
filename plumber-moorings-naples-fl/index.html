@@ -11,7 +11,7 @@
 <link href="/assets/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/assets/favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="/assets/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="Plumber in The Moorings, Naples FL | Plumbing Services" property="og:title"/>
 <meta content="Plumbing service for The Moorings in Naples, from leak detection and water heaters to drain cleaning and fixture repair. Call (903) 651-5125" property="og:description"/>
 <meta content="website" property="og:type"/>
@@ -342,6 +342,16 @@ main p{font-size:16px}
  "longitude": -81.7942944
  }
 }</script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">@media(max-width:900px){button[data-menu-fit],button[data-close-fit]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-menu-fit]:has(.menu-fit-lines){display:inline-grid;place-items:center;color:#1b2b3b;background:#fff;border:1px solid #64748b}button[data-menu-fit] .menu-fit-lines{display:block!important;inline-size:22px;block-size:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-menu-fit]:has(.menu-fit-lines)::before,button[data-menu-fit]:has(.menu-fit-lines)::after{content:none!important}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -383,11 +393,11 @@ main p{font-size:16px}
 <a href="/contact/">Contact</a>
 <a class="btn navcall" href="tel:+19036515125">☎ Call Now</a>
 </div>
-<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle"></button>
+<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle" data-menu-fit><span class="menu-fit-lines" aria-hidden="true"></span></button>
 </div></nav>
 <div aria-label="Navigation menu" aria-modal="true" class="mob-drawer" hidden="" id="mob-drawer" role="dialog">
 <div class="drawer-inner">
-<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close">✕</button>
+<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close" data-close-fit>✕</button>
 <ul>
 <li><a href="/">Home</a></li>
 <li><a href="/about/">About</a></li>
@@ -441,6 +451,8 @@ main p{font-size:16px}
 <p class="lead">The City of Naples lists The Moorings between Coquina Sands to the south and Park Shore to the north. The neighborhood covers more than 1,300 acres and includes approximately 4,000 homes and condominiums. Milton Link's development company bought the land in 1957. Boaters, kayakers and paddle boarders can reach the Gulf and Moorings Bay through Doctors Pass.</p>
 <p class="lead">The Moorings, Coquina Sands and Park Shore fall within the Moorings Bay Taxing District, and a City of Naples citizens committee advises the City Council on maintenance dredging of canals and waterways, including Doctors Pass. Property owners can join the Moorings Property Owners Association, which offers beach park parking, member events and neighborhood news.</p>
 </div></section>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+19036515125">Call (903) 651-5125</a></section>
 <section class="sec b" id="services"><div class="wrap">
 <div class="kick">Services</div>
 <h2>Plumbing Services For Moorings Homes And Condos</h2>

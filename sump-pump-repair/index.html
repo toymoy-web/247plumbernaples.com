@@ -11,7 +11,7 @@
 <link href="/assets/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/assets/favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <link href="/assets/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="Emergency Sump Pump Repair Naples FL | Naples 24/7" property="og:title"/>
 <meta content="Emergency sump pump repair in Naples, FL. Pump failed, pit overflowing, or storm water rising? We respond 24/7. Call (903) 651-5125 for same-day help." property="og:description"/>
 <meta content="website" property="og:type"/>
@@ -343,6 +343,25 @@ main p{font-size:16px}
  "longitude": -81.7942944
  }
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">@media(max-width:900px){button[data-menu-fit],button[data-close-fit]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-menu-fit]:has(.menu-fit-lines){display:inline-grid;place-items:center;color:#1b2b3b;background:#fff;border:1px solid #64748b}button[data-menu-fit] .menu-fit-lines{display:block!important;inline-size:22px;block-size:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-menu-fit]:has(.menu-fit-lines)::before,button[data-menu-fit]:has(.menu-fit-lines)::after{content:none!important}}.service-hero-early-call{display:none}.service-hero-early-call.show-wide{display:block;margin:.65rem 0}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.55rem .88rem;border-radius:.55rem;background:#f7faff;color:#1b2b3b!important;border:1px solid #9bb5c8;font-weight:750;text-decoration:none}.service-hero-early-call a:focus-visible{outline:2px solid #ffb65c;outline-offset:2px}@media(max-width:700px){.service-hero-early-call{display:block;margin:.6rem 0 .85rem}}.viewport-closing-call{box-sizing:border-box;margin:1.5rem 0 1rem;padding:clamp(1rem,2.4vw,1.45rem);border:1px solid #bac9d3;border-radius:.65rem;background:#edf3f7;color:#1d3444}.viewport-closing-call p{margin:0 0 .8rem;color:inherit}.viewport-closing-call a{display:inline-flex;min-height:44px;align-items:center;box-sizing:border-box;padding:.6rem .9rem;border-radius:.4rem;background:#1c3b58;color:white!important;font-weight:700;text-decoration:none}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -384,11 +403,11 @@ main p{font-size:16px}
 <a href="/contact/">Contact</a>
 <a class="btn navcall" href="tel:+19036515125">☎ Call Now</a>
 </div>
-<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle"></button>
+<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle" data-menu-fit><span class="menu-fit-lines" aria-hidden="true"></span></button>
 </div></nav>
 <div aria-label="Navigation menu" aria-modal="true" class="mob-drawer" hidden="" id="mob-drawer" role="dialog">
 <div class="drawer-inner">
-<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close">✕</button>
+<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close" data-close-fit>✕</button>
 <ul>
 <li><a href="/">Home</a></li>
 <li><a href="/about/">About</a></li>
@@ -423,7 +442,8 @@ main p{font-size:16px}
 <section class="hero has-hero"><img alt="Water-filled sump pit with a valve and discharge piping, the kind of system serviced in Naples, FL" class="hero-bg" decoding="async" fetchpriority="high" height="900" src="/assets/images/naples-sump-pump-repair.jpg" width="1600"/><div class="wrap">
 <div>
 <div class="badge">24/7 Emergency Dispatch</div>
-<h1>Emergency Sump Pump Repair in <span>Naples, FL</span></h1>
+<h1>Emergency Sump Pump Repair in <span>Naples, FL</span></h1><div class="service-hero-early-call"><a href="tel:+19036515125">Call (903) 651-5125</a></div>
+<p class="service-hero-intake">When you call, tell us whether the sump pump won’t start, won’t stop, or needs replacing.</p>
 <p>Sump pumps are less common in Naples than in northern states, but where a home has one, a failure during a wet-season storm means a flooded garage or lower level. We repair sump pumps, drainage pumps, and sewage ejector pumps, and we add battery backups for outages.</p>
 <div class="cta-row"><a class="btn" href="tel:+19036515125">☎ (903) 651-5125</a><a class="btn ghost" href="#pricing">See Pricing</a></div>
 </div>
@@ -441,6 +461,19 @@ main p{font-size:16px}
 <p class="lead">Often, no. Most Naples homes are slab-on-grade with no basement, so the deep sump pits common in northern basements are rare here. The ground is also close to the water table in much of Florida, which is why pumps appear in specific places and not everywhere.</p>
 <p class="lead">Where we do see them: garages and stairwells set below grade, lower-level rooms in multi-level homes, drainage pits tied to French drains on low lots, and sewage ejector basins for a bathroom or wet bar that sits below the main sewer line. Each one fails differently, so the first job is working out which kind of pump you have.</p>
 </div></section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the sump pit filling up?</strong><p class="body-dispatch-text">Say whether the pump runs, cycles nonstop or has stopped moving water.</p></div><a class="body-dispatch-call" href="tel:+19036515125">Call (903) 651-5125</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-p0" aria-labelledby="leadsmart-intake-p0-title">
+<h2 id="leadsmart-intake-p0-title">Sewage ejector repair, replacement or installation</h2>
+<p>Say if you need a sewage ejector pump repaired, replaced or installed in a sealed wastewater basin. A groundwater sump pump in an open pit is a different service. Report whether the affected pump is the primary or backup and whether water is rising now.</p>
+<p>Liberty Pumps and Zoeller are examples of sewage pump brands. Mention the brand if you know it. A sealed sewage basin below a bathroom is a different job from a groundwater sump.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
+<h2 id="leadsmart-intake-brand-title">Groundwater pump label</h2>
+<p>Zoeller and Wayne are examples of groundwater sump pump brands. If you can see the label without opening the pit or touching the equipment, tell the dispatcher which brand is installed and if there is a backup pump.</p>
+</section>
 <section class="sec b"><div class="wrap">
 <div class="kick">Pump Types</div>
 <h2>Three Machines That All Get Called A Sump Pump</h2>
@@ -515,13 +548,14 @@ main p{font-size:16px}
 
 <p style="margin-top:22px;font-size:14.5px;color:var(--gray)">Pump not working? Call <a href="tel:+19036515125" style="color:var(--cobalt-d);font-weight:700">(903) 651-5125</a> and tell us what you are seeing.</p>
 </div></section>
+<section class="viewport-closing-call" data-service-close="true" aria-label="Closing service call"><p><strong>Is the sump pit filling up?</strong> Say whether the pump runs, cycles nonstop or has stopped moving water.</p><a href="tel:+19036515125">Call (903) 651-5125</a></section>
 </article>
 <aside aria-label="24/7 emergency line" class="sidecard">
 <div class="kick">24/7 Emergency Line Open</div>
 <h3>Pit Filling Up?</h3>
 <p>A pump that will not run or will not move water needs attention today.</p>
 <a class="btn" href="tel:+19036515125">☎ (903) 651-5125</a>
-<ul><li>A flat, written quote before work begins</li><li>Same-day service available</li><li>Naples and all of Collier County</li></ul>
+<ul><li>A flat, written quote before work begins</li><li>Ask dispatch about availability</li><li>Naples and all of Collier County</li></ul>
 Water damage restoration →
 </aside>
 </div></section>
